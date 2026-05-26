@@ -1,0 +1,15 @@
+{
+  "short_name": "Inparques",
+  "name": "Sistema Bomberos Inparques",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#991b1b",
+  "background_color": "#ffffff"
+}
